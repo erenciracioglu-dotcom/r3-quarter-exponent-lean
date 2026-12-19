@@ -1,5 +1,10 @@
 # Three-term progression-free sets: an upper bound with exponent 1/4 (Lean 4)
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-19-000108.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000108)
+
+Registered in the [Palomar](https://palomar-registry.org/) registry as **PALOMAR-2026-12-19-000108** (version 1, 19 December 2026).
+The registered source is commit `e7d475bf19b9e104f01e3bed2ec3d5b202236d6b`; later commits change only this README.
+
 A complete Lean 4 / Mathlib proof that every subset `A ⊆ {1, …, n}` (`n ≥ 100`) with
 no nontrivial three-term arithmetic progression satisfies
 
